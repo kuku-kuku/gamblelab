@@ -1,0 +1,70 @@
+[
+  {
+    "id": "1ad14293-a12c-4270-83cc-bca846e07292",
+    "ts": "2026-01-30T15:56:34.427Z",
+    "guildId": "1466708872822526095",
+    "channelId": "1466824275104366592",
+    "ticketType": "deposit",
+    "action": "ACCEPTED",
+    "userId": "330704308272365568",
+    "staffId": "297820867872948245",
+    "staffRole": "FINANCE",
+    "amountShown": "100k",
+    "method": "OSRS"
+  },
+  {
+    "id": "ed2b297b-1c09-487c-a66f-14f6959e2092",
+    "ts": "2026-01-30T15:56:38.079Z",
+    "guildId": "1466708872822526095",
+    "channelId": "1466824275104366592",
+    "ticketType": "deposit",
+    "action": "CANCELLED",
+    "userId": "330704308272365568",
+    "staffId": "297820867872948245",
+    "staffRole": "FINANCE",
+    "amountShown": "100k",
+    "method": "OSRS"
+  },
+  {
+    "id": "109be642-a548-4cbb-b059-db2c62d73ace",
+    "ts": "2026-01-31T08:22:59.750Z",
+    "guildId": "1466708872822526095",
+    "channelId": "1467072579062861928",
+    "ticketType": "deposit",
+    "action": "CONFIRMED",
+    "userId": "330704308272365568",
+    "staffId": "1248548686657486860",
+    "staffName": "Saras",
+    "staffRole": "FINANCE",
+    "amountShown": "100m",
+    "method": "OSRS"
+  },
+  {
+    "id": "6e114a82-0d29-4deb-b93b-91098d182b2b",
+    "ts": "2026-01-31T08:24:34.297Z",
+    "guildId": "1466708872822526095",
+    "channelId": "1467072965828153497",
+    "ticketType": "withdraw",
+    "action": "COMPLETED",
+    "userId": "330704308272365568",
+    "staffId": "1248548686657486860",
+    "staffName": "Saras",
+    "staffRole": "FINANCE",
+    "amountShown": "100m",
+    "method": "WITHDRAW"
+  },
+  {
+    "id": "75482a5b-3d4b-4968-9aa6-095230add21b",
+    "ts": "2026-01-31T08:36:49.350Z",
+    "guildId": "1466708872822526095",
+    "channelId": "1467075513788006547",
+    "ticketType": "withdraw",
+    "action": "COMPLETED",
+    "userId": "330704308272365568",
+    "staffId": "1248548686657486860",
+    "staffName": "Saras",
+    "staffRole": "FINANCE",
+    "amountShown": "100k",
+    "method": "WITHDRAW"
+  }
+]
